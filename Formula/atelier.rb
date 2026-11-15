@@ -1,25 +1,25 @@
 class Atelier < Formula
   desc "The `atelier` command — install, update, back up, and manage your Atelier CMS appliance."
   homepage "https://github.com/aincient-labs/manager"
-  version "0.16.0"
+  version "0.17.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/aincient-labs/manager/releases/download/v0.16.0/atelier-aarch64-apple-darwin.tar.xz"
-      sha256 "5e837abf2dd3ff278b6bfc7d78f54bba866c686c611517154fb85803d546cf75"
+      url "https://github.com/aincient-labs/manager/releases/download/v0.17.0/atelier-aarch64-apple-darwin.tar.xz"
+      sha256 "4d69b0a63931399188a0108e9dab87ca3f5c5f14a2b17c37938bdcddc2f687ad"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/aincient-labs/manager/releases/download/v0.16.0/atelier-x86_64-apple-darwin.tar.xz"
-      sha256 "b41063bb36f6119aafc55d0726f934a327c8b8e98ece394d796193d61f61968d"
+      url "https://github.com/aincient-labs/manager/releases/download/v0.17.0/atelier-x86_64-apple-darwin.tar.xz"
+      sha256 "130cfa7952961d241a14d337fed5cbf4e386bc39fd196a33cf31b4a64bf73761"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/aincient-labs/manager/releases/download/v0.16.0/atelier-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "b0c9b266e5248da57e230ef67ded12416289bca5351c6003f3db186a54974012"
+      url "https://github.com/aincient-labs/manager/releases/download/v0.17.0/atelier-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "000085387ca5a2608993ca80b78098355f5b6ef87e9091a8e4e4d5062bd7fde6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/aincient-labs/manager/releases/download/v0.16.0/atelier-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "9c4d3b4fe663d44b8c494e68863abc43c7d1be5fc0235417f00ef3abbb536250"
+      url "https://github.com/aincient-labs/manager/releases/download/v0.17.0/atelier-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "2aef6cbc82cb89e2845383fe6b619bca342c7a26ca7e760c1d9f12787737460f"
     end
   end
   license "GPL-2.0-or-later"
